@@ -1,0 +1,9 @@
+.venv/
+.env
+logs/
+__pycache__/
+*.py[cod]
+conversations.json
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
